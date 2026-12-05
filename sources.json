@@ -1,0 +1,47 @@
+{
+  "product_id": "enterprise-ai-faq",
+  "version": "1.0.0",
+  "snapshot_at": "2026-11-23",
+  "public_page": "https://isaac2024.online/enterprise-faq/",
+  "assets": [
+    {
+      "file": "assets/model.js",
+      "url": "https://isaac2024.online/home-assets/enterprise-faq-node-text-trim-20261002-v1/model.js",
+      "sha256": "e9debe945511d4f9403cb1feafb3f9253327fa64a514ed16d146f0f6c50216f6",
+      "changed": false
+    },
+    {
+      "file": "assets/stories.js",
+      "url": "https://isaac2024.online/home-assets/enterprise-faq-safety-copy-20261004-v1/stories.js",
+      "sha256": "218dc76439a6066e2514ea2db55c7b5f4a738040911334bb5ba8d4311f616fba",
+      "changed": false
+    },
+    {
+      "file": "assets/explorer.js",
+      "url": "https://isaac2024.online/home-assets/enterprise-faq-node-text-trim-20261002-v1/explorer.js",
+      "sha256": "813cb00c54fc892529c73f68152ba71100031308e3274175ccdac842ad38ace3",
+      "changed": false
+    },
+    {
+      "file": "assets/explorer.css",
+      "url": "https://isaac2024.online/home-assets/enterprise-faq-node-text-trim-20261002-v1/explorer.css",
+      "sha256": "3b9962c7a14eb726fbb98deddaccc289f1e4a08e0d0372ce2efa592e749ffb2c",
+      "changed": false
+    },
+    {
+      "file": "assets/echarts.min.js",
+      "url": "https://isaac2024.online/home-assets/enterprise-faq-explorer-20260927-v1/vendor/echarts.min.js",
+      "sha256": "baa8dfe7e1d9336b98e8986ba7e20ea15e7cdbea1ef42a59d59478632fa45a1d",
+      "changed": false
+    },
+    {
+      "file": "assets/touch.css",
+      "url": "https://isaac2024.online/home-assets/enterprise-faq-mobile-20260929-v1/touch.css",
+      "sha256": "d0352f5d12dfdaac1a34ea05bb1340e74fbc6325c308b6328b3716d6ba2b4c08",
+      "changed": false
+    }
+  ],
+  "echarts_version": "6.0.0",
+  "model_changes": false,
+  "public_html_sha256": "4793a918c44caefe903aa1ae75f8a106a75ce7f7e0f31dc4d1e68dcc8495720e"
+}
